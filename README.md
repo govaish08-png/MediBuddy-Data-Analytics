@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="visuals/medibuddy-project-banner.png" alt="MediBuddy Insurance Data Analytics Banner" width="100%">
+</p>
+
 # MediBuddy Insurance Data Analytics
 
 An end-to-end insurance data analytics project combining **Python, exploratory data analysis (EDA), machine learning, and Power BI** to investigate insurance charge patterns and evaluate predictive models.
