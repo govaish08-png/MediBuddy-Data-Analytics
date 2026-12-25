@@ -130,6 +130,12 @@ The project includes an interactive Power BI report with two pages:
 
 The interactive `.pbix` dashboard is maintained separately and is available upon request for private review. It is not included in this public repository because it contains imported row-level data.
 
+### Dashboard Preview
+
+![MediBuddy Insurance Analytics Dashboard](visuals/insurance-analytics-overview.png)
+
+*Interactive Power BI dashboard featuring customer demographics, policy distribution, and insurance charge insights.*
+
 ## Repository Structure
 
 ```text
