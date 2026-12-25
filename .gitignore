@@ -1,0 +1,29 @@
+# Private source datasets and processed records
+data/raw/
+data/processed/
+
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Private row-level prediction output
+reports/test_predictions.csv
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Keep Power BI files with embedded row-level data private
+powerbi/*.pbix
+
+# Keep row-level prediction exports private
+reports/test_predictions.csv
+reports/test_predictions_public.csv
